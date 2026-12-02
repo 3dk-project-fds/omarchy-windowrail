@@ -6,7 +6,7 @@ import Quickshell.Wayland._Screencopy
 import qs.Commons as Commons
 import qs.Ui
 
-// Fenster-Bahn — Overlay (M4: freie Bahn, Rahmen, sanftes Zentrieren).
+// Window Rail — Overlay (M4: freie Bahn, Rahmen, sanftes Zentrieren).
 Item {
   id: root
 

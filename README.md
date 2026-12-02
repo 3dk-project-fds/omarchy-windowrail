@@ -1,10 +1,10 @@
-# Fenster-Bahn / Window Rail
+# Window Rail
 
 > Ein Fenster-Übersichts-Overlay für Omarchy – eine vertikale „Bahn“ in der Mitte des Bildschirms, die **alle** Fenster als Live-Vorschau zeigt.
 >
 > A window-overview overlay for Omarchy – a vertical “rail” in the middle of the screen that shows **all** your windows as live previews.
 
-![Fenster-Bahn – offene Bahn mit Live-Fenstervorschau](screenshots/windowrail.png)
+![Window Rail – offene Bahn mit Live-Fenstervorschau](screenshots/windowrail.png)
 
 <details>
 <summary>Umgebung / context (Omarchy-Desktop, Menü, OmaWrite)</summary>
@@ -71,7 +71,7 @@ omarchy plugin remove 3dk.windowrail
 ## Keybinding
 The plugin does **not** register a global shortcut on its own. Add it once to `~/.config/hypr/bindings.lua`, then `hyprctl reload`:
 ```lua
-o.bind("SUPER + R", "Fenster-Bahn", "omarchy-shell shell toggle 3dk.windowrail")
+o.bind("SUPER + R", "Window Rail", "omarchy-shell shell toggle 3dk.windowrail")
 ```
 
 ## Anpassung / Tweaking
