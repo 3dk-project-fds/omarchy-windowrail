@@ -4,9 +4,18 @@
 >
 > A window-overview overlay for Omarchy – a vertical “rail” in the middle of the screen that shows **all** your windows as live previews.
 
-![Fenster-Bahn](screenshots/windowrail.png)
+![Fenster-Bahn – offene Bahn mit Live-Fenstervorschau](screenshots/windowrail.png)
 
-*(Vorschau-Layout shown; window contents redacted for privacy.)*
+<details>
+<summary>Umgebung / context (Omarchy-Desktop, Menü, OmaWrite)</summary>
+
+![Omarchy-Menü](screenshots/omarchy-menu.png)
+
+![OmaWrite](screenshots/omawrite.png)
+
+![Desktop](screenshots/desktop.png)
+
+</details>
 
 ---
 
