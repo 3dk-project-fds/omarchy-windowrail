@@ -3,7 +3,6 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Hyprland
 import Quickshell.Wayland._Screencopy
-import qs.Commons
 import qs.Commons as Commons
 import qs.Ui
 

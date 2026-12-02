@@ -4,7 +4,8 @@
   "name": "Fenster-Bahn",
   "version": "1.1.0",
   "author": "3DK",
-  "description": "Fenster-Übersicht als vertikale, mittige Overlay-Bahn (SUPER+R)",
+  "license": "MIT",
+  "description": "Vertical, centred overlay rail (SUPER+R) showing every window as a live preview · Vertikale Fenster-Übersicht (SUPER+R) mit Live-Vorschau aller Fenster",
   "kinds": [
     "overlay"
   ],

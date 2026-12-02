@@ -56,6 +56,18 @@ Press **`SUPER + R`** to open a vertical rail, centered, spanning the full scree
 omarchy plugin add https://github.com/3dk-project-fds/omarchy-windowrail.git --enable
 ```
 
+## Removal / Entfernen
+```bash
+omarchy plugin remove 3dk.windowrail
+```
+
+> This only uninstalls the plugin. Your global keybinding in `~/.config/hypr/bindings.lua` is not touched by the plugin — remove that line yourself if you no longer need it.
+
+## Dependencies
+- Omarchy shell (`omarchy-shell`), Hyprland
+- Quickshell Screencopy (`Quickshell.Wayland._Screencopy`) for the live previews
+- No external binaries, no network calls
+
 ## Keybinding
 The plugin does **not** register a global shortcut on its own. Add it once to `~/.config/hypr/bindings.lua`, then `hyprctl reload`:
 ```lua
